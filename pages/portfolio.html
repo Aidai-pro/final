@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | [Ваше Имя]</title>
+    <link rel="stylesheet" href="/css/core.css"> 
+    
+    <style>
+        
+        body {
+            background-color: rgb(29, 19, 65);
+            padding-top: 50px;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        
+
+        .portfolio-header {
+            text-align: center;
+            padding: 50px 0;
+        }
+        .portfolio-header h1 {
+            color: white;
+            font-size: 55px;
+            margin-bottom: 5px;
+        }
+        .portfolio-header p {
+            color: var(--orange);
+            font-size: 24px;
+            margin-bottom: 25px;
+        }
+        .about-me-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            padding: 40px 0;
+            margin-bottom: 50px;
+            border-top: 2px solid #222;
+        }
+        .profile-photo {
+            flex-shrink: 0; /* Не сжимать */
+            width: 200px;
+            height: 200px;
+            border-radius: 50%; /* Круглое фото */
+            overflow: hidden;
+            border: 5px solid var(--orange); /* Оранжевый ободок */
+        }
+        .profile-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .about-text h3 {
+            color: var(--orange);
+            font-size: 30px;
+            margin-bottom: 15px;
+            text-align: left;
+        }
+        .about-text p {
+            line-height: 1.6;
+            font-size: 18px;
+        }
+
+       
+
+        .projects-section h2 {
+            color: white;
+            font-size: 40px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid var(--orange);
+            padding-bottom: 15px;
+        }
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding-bottom: 50px;
+        }
+        .project-item {
+            background: #1c1c1e;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #333;
+        }
+        .project-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(255, 165, 0, 0.3);
+        }
+        .project-image {
+            width: 100%;
+            height: 400px;
+            background-color: #333; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
+            color: #aaa;
+        }
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+        }
+        .project-info {
+            padding: 20px;
+        }
+        .project-info h4 {
+            color: var(--orange);
+            margin-bottom: 8px;
+            font-size: 22px;
+        }
+        .project-info p {
+            font-size: 16px;
+            margin-bottom: 15px;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="portfolio-header">
+            <h1>Портфолио Казаковой Айдай</h1>
+            <p>Студент МУЦА | JavaScript Enthusiast</p>
+            <a href="mailto:kazakova_a@iuca.kg" class="btn">Связаться со мной</a>
+        </header>
+
+        <section class="about-me-section">
+            <div class="profile-photo">
+                <img src="../images/5247256365976194583.jpg" alt="Мое фото">
+                </div>
+            <div class="about-text">
+                <h3>Обо мне</h3>
+                <p>
+                    Образование: 2022-2025:Гумманитарно-Техничский Колледж при МУЦА(Средне-техничкое)
+                    <br><br>
+                    На данный момент я являюсь студенткой третьего курса ИТ и изучаю разные направления своей профессии. начиная от дизайна и заканчивая базами данных. 
+                    В этом портфолио я демонстрирую свои способности в создании функциональных и удобных веб-решений. На данном этапе обучения я сосредоточена на закреплении фундаментальных принципов разработки и готова к углубленному изучению профильных дисциплин. 
+
+                </p>
+            </div>
+        </section>
+
+        <section class="projects-section">
+            <h2>Мои Работы</h2>
+            
+            <div class="project-grid">
+                
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="../images/9.png">
+                    </div>
+                    <div class="project-info">
+                        <h4>"Echo" UI/UX</h4>
+                        <p>Echo — это мобильное приложение для прослушивания музыки. Он нужен тем, кто хочет
+быстро и приятно слушать свои треки, собирать плейлисты и открывать что-то новое, не
+отвлекаясь на сложные меню и рекламу. </p>
+                        <a href="https://www.figma.com/design/T6GTI4GHBcLPadW2LenPBQ/echo-library?node-id=0-1&p=f&t=MYQ1L1t13IUkT9zA-0" target="_blank" style="color:var(--orange);">Смотреть вживую →</a>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="../images/6.png" alt="clinic">
+                    </div>
+                    <div class="project-info">
+                        <h4>"McLean" UI/UX</h4>
+                        <p>Our organization focuses on promoting mental well-being among vulnerable children and teenagers. What sets us apart is our commitment to helping those who need support right now.</p>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="../images/5.png" alt="gg">
+                    </div>
+                    <div class="project-info">
+                        <h4>GiggleGram website</h4>
+                        <p>GiggleGram: An Innovative Social Network with an
+Environmental Mission. GiggleGram is a new social
+network for sharing photos and messages, but with a
+unique approach. Our mission is not only to connect
+people but also to promote the development of
+green energy worldwide.</p>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
